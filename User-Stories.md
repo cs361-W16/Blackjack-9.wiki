@@ -48,3 +48,14 @@
 -If the dealer and the player end on the same total, the money stays and the next hand starts
 
 **Confirmation:** Once the player's turn ends, the dealer should automatically follow the blackjack dealer rules correctly as described.
+
+## Initial Bet
+**Card:** As a user, I want each hand of blackjack to start with an initial bet, or ante, from the players so that the pot always starts with money in it.
+
+**Conversation:**
+
+-The player should start with $100. The dealer's money is unknown and assumed to be unlimited
+
+-The player starts each hand by automatically betting $2. This is the ante
+
+**Confirmation:** At the start of each hand, the pot should increase by $2 automatically, while the player's money should decrease by $2 automatically, indicating that the initial bet was successfully made. 
