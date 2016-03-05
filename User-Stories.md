@@ -1,6 +1,3 @@
-## Allow Splitting
-As a user, I would like to be able to split my hand, so that I can achieve my dreams of being an uber-pro blackjack player.
-
 ## Initial Deal
 **Card:** As a user, I want to be able to have the initial deal happen when the hand starts.
 
