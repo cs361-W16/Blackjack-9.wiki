@@ -1,1 +1,1 @@
-![UML Proposal](https://plus.google.com/103499470583279898645/posts/RKCx8kAuZRh?pid=6258434992551947874&oid=103499470583279898645)
+![UML Proposal, if down contact Touku Chat: chat@oreogonstate.edu](https://lh3.googleusercontent.com/-Vw2qQS_rgCk/Vtptd5Tu7mI/AAAAAAAAAo8/Zwd0VQWq9e0/w508-h491-no/umlProposal.png)
