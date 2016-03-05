@@ -25,3 +25,26 @@
 -If the player has 2 cards of the same value, they can choose to split, turning their hand into 2 separate hands which they play separately. The player must pay another ante for the new hand
 
 **Confirmation:** Upon selecting the hit, stay, double down, or split options, the correct blackjack rules are followed as described.
+
+## Dealer Rules
+**Card:** As a user, I want the dealer to follow the proper dealer rules while playing blackjack so that I as the player can properly compete with them.
+
+**Conversation:**
+
+-When the player is done with their turn, the dealer should show all their cards
+
+-The dealer should then add up their cards, counting Aces as 11 unless this causes them to bust
+
+-If the dealers total is less than 17, they should hit
+
+-If the dealers total is 17 or more, they should stay
+
+-The dealer cannot split or bet or take actions based on the player's turn
+
+-If the dealer's total exceeds 21, they bust and the player wins
+
+-If at the end of the hand the player has a greater total than the dealer, but not greater than 21, the player wins
+
+-If the dealer and the player end on the same total, the money stays and the next hand starts
+
+**Confirmation:** Once the player's turn ends, the dealer should automatically follow the blackjack dealer rules correctly as described.
