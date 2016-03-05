@@ -5,6 +5,7 @@ As a user, I would like to be able to split my hand, so that I can achieve my dr
 **Card:** As a user, I want to be able to have the initial deal happen when the hand starts.
 
 **Conversation:**
+
 -When the hand is started, the dealer and the player should each be dealt 2 cards
 
 -The player should be dealt 2 face up cards
